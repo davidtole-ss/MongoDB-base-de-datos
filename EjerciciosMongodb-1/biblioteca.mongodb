@@ -1,0 +1,51 @@
+use('biblioteca')
+
+
+// db.inventory.insertMany([{
+// libro: 'El señor de los anillos',
+//     autor: 'J.R.R. Tolkien',
+//     precio: 25,
+//     paginas: 1200,
+//     lanzamiento: 1954, 
+//     editorial: 'Allen & Unwin'
+// },
+// {
+//     libro: 'Harry Potter y la piedra filosofal',
+//     autor: 'J.K. Rowling',
+//     precio: 12,
+//     paginas: 309,
+//     lanzamiento: 1997,
+//     editorial: 'Bloomsbury'
+// }
+// ])
+// db.inventory.insertMany([
+//     {
+//         libro: 'El nombre de la rosa',
+//         autor: 'Umberto Eco',
+//         precio: 18,
+//         paginas: 512,
+//         lanzamiento: 1980,
+//         editorial: 'Lumen'
+//     },
+//     {
+//         libro: 'Cien años de soledad',
+//         autor: 'Gabriel García Márquez',
+//         precio: 15,
+//         paginas: 471,
+//         lanzamiento: 1967,
+//         editorial: 'Sudamericana'
+//     },
+//     {
+//         libro: 'Don Quijote de la Mancha',
+//         autor: 'Miguel de Cervantes',
+//         precio: 10,
+//         paginas: 863,
+//         lanzamiento: 1605,
+//         editorial: 'Francisco de Robles'
+//     }
+// ])
+db.getMongo().getDBs()
+db.getCollectionNames()
+db.inventory.find({}, {precio:0})
+db.inventory.deleteOne({ libro: "" })
+db.inventory.deleteMany({ paginas: 471 })
