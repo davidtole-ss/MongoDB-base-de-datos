@@ -76,8 +76,8 @@ use('personajesAnime')
 //         "es_humano": true
 //     }
 // ])
-// db.personajes.find()
-// db.personajes.findOne()
+// db.personajes.find({})
+// db.personajes.findOne({})
 // db.personajes.find({ "anime": "Dragon Ball" })
 // db.personajes.find({ "nombre": "Eren Jaeger" })
 // db.personajes.find({}, { nombre: 1, poder: 1 })
